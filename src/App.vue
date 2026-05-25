@@ -16,11 +16,6 @@ import MyFooter from './components/MyFooter.vue'
 </template>
 
 <style>
-router-view {
-  height: 100%;
-  flex: 1;
-}
-
 .page {
   width: 1000px;
   margin-left: auto;
